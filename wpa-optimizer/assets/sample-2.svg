@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Rolling blue waves">
+  <rect width="400" height="240" fill="#eff6ff"/>
+  <path d="M0 120q50-40 100 0t100 0 100 0 100 0v120H0z" fill="#60a5fa"/>
+  <path d="M0 160q50-40 100 0t100 0 100 0 100 0v80H0z" fill="#0b57d0"/>
+</svg>

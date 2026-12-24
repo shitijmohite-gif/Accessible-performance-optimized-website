@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Blue mountains under a pale sky">
+  <rect width="400" height="240" fill="#dbeafe"/>
+  <circle cx="320" cy="60" r="28" fill="#fff"/>
+  <path d="M0 240V150l90-70 80 80 70-50 160 110z" fill="#0b57d0"/>
+  <path d="M0 240V190l110-50 90 50 80-30 120 80z" fill="#1e3a8a"/>
+</svg>
